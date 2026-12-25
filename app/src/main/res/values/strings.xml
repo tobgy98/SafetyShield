@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">درع الأمان</string>
+    <string name="notification_channel_name">خدمة الحماية (درع الأمان)</string>
+    <string name="notification_channel_description">إشعار دائم لعمل فلترة DNS المحلية عبر dns.adguard.com وحجب المواقع الضارة</string>
+    <string name="device_admin_label">حماية درع الأمان</string>
+    <string name="device_admin_description">يمنع حذف تطبيق درع الأمان بسهولة لحماية الجهاز من المواقع الإباحية وغير الرسمية.</string>
+</resources>
